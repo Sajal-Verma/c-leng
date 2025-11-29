@@ -1,0 +1,35 @@
+*{
+  box-sizing: border-box;
+}
+#head {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: aquamarine;
+}
+
+h1 {
+  font-size: 15vh;
+}
+
+.cen {
+  align-content: center;
+  background-color: blue;
+  height: 30%;
+  width: 50%;
+  border: 5px;
+  border-color: black;
+  text-align: center;
+  margin: 0%;
+}
+
+#con {
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: row;
+}
+
+#main {
+  height: 100%;
+  width: 100%;
+}

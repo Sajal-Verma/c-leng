@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Your Gem</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom right, #fbe8d3, #ffd8a8);
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            background-color: #ffa64d;
+        }
+
+        header nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+        }
+
+        header nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            text-align: center;
+            padding: 50px;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        .gem-icon {
+            display: block;
+            margin: 0 auto 20px;
+            width: 100px;
+            height: 100px;
+            background: url('gem-icon.png') no-repeat center center;
+            background-size: contain;
+        }
+
+        .tracker {
+            max-width: 500px;
+            margin: 0 auto;
+            background: #ffd3a3;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .tracker label {
+            display: block;
+            font-size: 1.2em;
+            margin-bottom: 5px;
+        }
+
+        .tracker input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: none;
+            border-radius: 5px;
+            background: #ffe6c7;
+        }
+
+        .tracker input:focus {
+            outline: 2px solid #ffa64d;
+        }
+
+        footer {
+            position: fixed;
+            bottom: 10px;
+            width: 100%;
+            text-align: center;
+            background-color: #ffa64d;
+            padding: 5px 0;
+            color: white;
+        }
+
+        .social-icons {
+            position: fixed;
+            left: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .social-icons a {
+            display: block;
+            margin: 10px 0;
+            width: 40px;
+            height: 40px;
+            background-color: #ffd3a3;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        .social-icons a img {
+            width: 20px;
+            height: 20px;
+        }
+
+        .tracker label, .tracker input {
+            text-align: left;
+        }
+
+        .tracker .order-details {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Track Your Gem</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">About</a>
+            <a href="#" style="color: orange;">Login</a>
+            <a href="#">Contact Us</a>
+            <a href="#" style="background: orange; padding: 5px 10px; border-radius: 5px; color: white;">Tracker</a>
+        </nav>
+    </header>
+    <div class="container">
+        <div class="gem-icon"></div>
+        <div class="tracker">
+            <label for="order-id">Order ID</label>
+            <input type="text" id="order-id" placeholder="Enter your Order ID">
+
+            <label for="registered-no">Registered No.</label>
+            <input type="text" id="registered-no" placeholder="Enter your Registered No.">
+
+            <div class="order-details">
+                <p><strong>Order Status:</strong> <span>Pending</span></p>
+                <p><strong>Order Details:</strong> <span>Details will appear here.</span></p>
+            </div>
+        </div>
+    </div>
+    <footer>
+        &copy; 2024 Track Your Gem. All rights reserved.
+    </footer>
+    <div class="social-icons">
+        <a href="#"><img src="twitter-icon.png" alt="Twitter"></a>
+        <a href="#"><img src="facebook-icon.png" alt="Facebook"></a>
+        <a href="#"><img src="instagram-icon.png" alt="Instagram"></a>
+        <a href="#"><img src="linkedin-icon.png" alt="LinkedIn"></a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,96 @@
+body {
+  margin: 0vw;
+}
+
+#mainh {
+  display: flex;
+  flex-direction: row;
+  margin: 0vw 3vw 0vw 0vw;
+  padding: 0vw;
+  width: fit-content;
+  height: fit-content;
+  align-self: center;
+}
+
+h1 {
+  font-size: 13.5vw;
+  font-family: "Rubik", serif;
+  text-transform: capitalize;
+  text-align: center;
+  color: #22293b;
+  text-shadow: 0.2vw 0.2vw 1vw #1e2639;
+  padding: 0vw;
+  margin: 0vw 0vw 0vw 5vw;
+}
+
+h2 {
+  font-size: 12vw;
+  font-family: "Rubik", serif;
+  text-transform: capitalize;
+  color: #252e48;
+  text-shadow: 0.2vw 0.2vw 1vw #1e2639;
+  padding: 0vw;
+  padding-top: 1vw;
+  margin: 0vw 0vw 0vw 2vw;
+
+}
+
+#head {
+  display: flex;
+  flex-direction: row;
+  background-color: #445278;
+  height: fit-content;
+  text-align: center;
+  padding: 0vw;
+  margin: 0vw;
+}
+
+#image {
+  border-radius: 15vw;
+  box-shadow: black;
+  height: 16vw;
+  width: 16vw;
+  background-color: #929cb6;
+  box-shadow: 0.2vw 0.2vw 3vw #1e2639;
+  padding: 0vw;
+  margin: 1vw;
+}
+
+
+p{
+  font-size: 2.5vw;
+  margin: 0vw;
+  text-transform: unset;
+}
+
+.mh{
+  font-size: 4vw;
+  margin-left: 5vw;
+  text-transform: capitalize;
+  padding: 0vw;
+}
+@media screen and (max-width: 480px) {
+#head {
+    align-items: center;
+  }
+#mainh {
+  flex-direction: column;
+  margin-left: 8.5vw;
+  padding: 0vw;
+}
+#image {
+height: 25vw;
+width: 25vw;
+margin: 3.5vw;
+}
+h1{
+  font-size:15vw ;
+  padding: 0vw;
+  margin: -2vw;
+}
+h2{
+  font-size: 14.5vw;
+  padding: 0vw;
+  margin: -2vw;
+}
+}

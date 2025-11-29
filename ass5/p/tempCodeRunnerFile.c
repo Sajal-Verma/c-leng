@@ -1,0 +1,13 @@
+#include<stdio.h>
+void main(){
+    char ch = 'a';
+    for (int i =1; i <= 5; i++)
+    {
+        for (int J = 0; J <= i; J++)
+        {
+            printf(" %c",ch);
+        }
+        printf("\n");
+    }
+    
+}
